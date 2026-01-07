@@ -1,1 +1,1 @@
-# gold_preice_predictor
+# Gold_price_prediction
