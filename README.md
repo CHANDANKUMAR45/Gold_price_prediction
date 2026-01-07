@@ -66,12 +66,21 @@ These steps significantly improved the overall performance of the prediction sys
 ---
 
 ## 📂 Project Structure
+
 Gold-Price-Prediction/
 │
-├── data/ # Dataset files
-├── notebooks/ # Jupyter notebooks
-├── models/ # Trained models
-├── README.md # Project documentation
+├── data/
+│   └── gold_price_data.csv
+│
+├── notebooks/
+│   └── gold_price_prediction.ipynb
+│
+├── models/
+│   └── trained_model.pkl
+│
+├── requirements.txt
+└── README.md
+
 
 
 
